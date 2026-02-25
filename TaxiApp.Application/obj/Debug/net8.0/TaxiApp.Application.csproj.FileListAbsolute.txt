@@ -1,0 +1,15 @@
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\bin\Debug\net8.0\TaxiApp.Application.deps.json
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\bin\Debug\net8.0\TaxiApp.Application.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\bin\Debug\net8.0\TaxiApp.Application.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.AssemblyInfoInputs.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.AssemblyInfo.cs
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\refint\TaxiApp.Application.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\ref\TaxiApp.Application.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\bin\Debug\net8.0\TaxiApp.Domain.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\bin\Debug\net8.0\TaxiApp.Domain.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp.Application.csproj.AssemblyReference.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Application\obj\Debug\net8.0\TaxiApp..21347395.Up2Date

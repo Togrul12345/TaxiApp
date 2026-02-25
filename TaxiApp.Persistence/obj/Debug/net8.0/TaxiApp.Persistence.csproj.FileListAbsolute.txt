@@ -1,0 +1,17 @@
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Persistence.deps.json
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Persistence.runtimeconfig.json
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Persistence.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Persistence.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Domain.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\bin\Debug\net8.0\TaxiApp.Domain.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.csproj.AssemblyReference.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.AssemblyInfoInputs.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.AssemblyInfo.cs
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp..67A6BC83.Up2Date
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\refint\TaxiApp.Persistence.dll
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.pdb
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\TaxiApp.Persistence.genruntimeconfig.cache
+C:\Users\Togrul\source\repos\TaxiApp\TaxiApp.Persistence\obj\Debug\net8.0\ref\TaxiApp.Persistence.dll

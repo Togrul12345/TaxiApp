@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "TaxiApp.WebApi.Controllers.StripeController",
+    "Method": "CreateCustomer",
+    "RelativePath": "api/Stripe/create-customer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "costumer",
+        "Type": "TaxiApp.WebApi.Models.StripeCostumer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApp.WebApi.Controllers.StripeController",
+    "Method": "CreateQrCode",
+    "RelativePath": "api/Stripe/CreateQrCode",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApp.WebApi.Controllers.StripeController",
+    "Method": "GetAllProduct",
+    "RelativePath": "api/Stripe/get-products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TaxiApp.WebApi.Controllers.TaxiReservationsController",
+    "Method": "CreateTaxiReservation",
+    "RelativePath": "api/TaxiReservations/CreateTaxiReservation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "TaxiApp.Application.Features.MediatR.TaxiReservation.Create.CreateTaxiReservationCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

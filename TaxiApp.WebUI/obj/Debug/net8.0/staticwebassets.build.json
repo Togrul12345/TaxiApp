@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6cNzGHYQ7ppq/JdZcZpuMoaoPh5EHi/Akueu66AmQ14=",
+  "Source": "TaxiApp.WebApi",
+  "BasePath": "_content/TaxiApp.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

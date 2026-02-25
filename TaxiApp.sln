@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35617.110
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiApp.Domain", "TaxiApp.Domain\TaxiApp.Domain.csproj", "{C950F985-DA28-4F26-AF6C-184B5735B4D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiApp.Application", "TaxiApp.Application\TaxiApp.Application.csproj", "{13E71EC7-EA89-454C-B257-B05C26CFDD9D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{892F826E-4294-4226-A53B-C512060BB951}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiApp.Persistence", "TaxiApp.Persistence\TaxiApp.Persistence.csproj", "{7F227344-EAF8-4088-91CB-4D379374950B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{9F10187B-D42D-42A6-B476-AC7DC0B5C33A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaxiApp.WebApi", "TaxiApp.WebUI\TaxiApp.WebApi.csproj", "{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C950F985-DA28-4F26-AF6C-184B5735B4D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C950F985-DA28-4F26-AF6C-184B5735B4D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C950F985-DA28-4F26-AF6C-184B5735B4D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C950F985-DA28-4F26-AF6C-184B5735B4D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13E71EC7-EA89-454C-B257-B05C26CFDD9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13E71EC7-EA89-454C-B257-B05C26CFDD9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13E71EC7-EA89-454C-B257-B05C26CFDD9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13E71EC7-EA89-454C-B257-B05C26CFDD9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F227344-EAF8-4088-91CB-4D379374950B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F227344-EAF8-4088-91CB-4D379374950B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F227344-EAF8-4088-91CB-4D379374950B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F227344-EAF8-4088-91CB-4D379374950B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C950F985-DA28-4F26-AF6C-184B5735B4D4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{13E71EC7-EA89-454C-B257-B05C26CFDD9D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7F227344-EAF8-4088-91CB-4D379374950B} = {892F826E-4294-4226-A53B-C512060BB951}
+		{76866C5D-5E8C-4914-B9BF-E135BDCA33E0} = {9F10187B-D42D-42A6-B476-AC7DC0B5C33A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D317DCF2-500B-44EF-BCB5-73BAD2C68F2F}
+	EndGlobalSection
+EndGlobal
