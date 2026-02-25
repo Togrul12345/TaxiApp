@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaxiApp.Persistence")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+82ca23baca821e2851515c151e8409f4b195d7b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c580a5c9205b439d239d0771594de6c173f5fa30")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaxiApp.Persistence")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaxiApp.Persistence")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,8 +7,8 @@
       "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\controllers\\taxireservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\controllers\\taxireservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\controllers\\stripecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +17,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7F227344-EAF8-4088-91CB-4D379374950B}|TaxiApp.Persistence\\TaxiApp.Persistence.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.persistence\\configurations\\planningtripconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -123,10 +127,6 @@
       "RelativeMoniker": "D:0:0:{7F227344-EAF8-4088-91CB-4D379374950B}|TaxiApp.Persistence\\TaxiApp.Persistence.csproj|solutionrelative:taxiapp.persistence\\signalr\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.webui\\controllers\\taxireservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76866C5D-5E8C-4914-B9BF-E135BDCA33E0}|TaxiApp.WebUI\\TaxiApp.WebApi.csproj|solutionrelative:taxiapp.webui\\controllers\\taxireservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{13E71EC7-EA89-454C-B257-B05C26CFDD9D}|TaxiApp.Application\\TaxiApp.Application.csproj|c:\\users\\togrul\\source\\repos\\taxiapp\\taxiapp.application\\features\\mediatr\\taxireservation\\create\\createtaxireservationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13E71EC7-EA89-454C-B257-B05C26CFDD9D}|TaxiApp.Application\\TaxiApp.Application.csproj|solutionrelative:taxiapp.application\\features\\mediatr\\taxireservation\\create\\createtaxireservationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -178,7 +178,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 202,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -218,24 +218,11 @@
               "RelativeToolTip": "TaxiApp.WebUI\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-25T11:54:47.821Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-25T11:54:47.821Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "LocationConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
-              "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
-              "RelativeToolTip": "TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T10:38:09.727Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "PlanningTripConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\PlanningTripConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\PlanningTripConfiguration.cs",
@@ -253,7 +240,7 @@
               "RelativeDocumentMoniker": "TaxiApp.WebUI\\appsettings.json",
               "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\appsettings.json",
               "RelativeToolTip": "TaxiApp.WebUI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-02-17T13:44:31.161Z",
               "EditorCaption": ""
@@ -266,14 +253,13 @@
               "RelativeDocumentMoniker": "TaxiApp.WebUI\\Controllers\\StripeController.cs",
               "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Controllers\\StripeController.cs",
               "RelativeToolTip": "TaxiApp.WebUI\\Controllers\\StripeController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAmwC8AAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwC8AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T13:49:02.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-17T13:49:02.669Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Program.cs",
               "RelativeDocumentMoniker": "TaxiApp.WebUI\\Program.cs",
@@ -281,12 +267,36 @@
               "RelativeToolTip": "TaxiApp.WebUI\\Program.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-17T12:09:23.682Z",
+              "WhenOpened": "2026-02-17T12:09:23.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaxiReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
+              "RelativeDocumentMoniker": "TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
+              "RelativeToolTip": "TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:54:04.147Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
+              "Title": "LocationConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
+              "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
+              "RelativeToolTip": "TaxiApp.Persistence\\Configurations\\LocationConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:38:09.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Location.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\Location.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\Location.cs",
@@ -298,7 +308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "PlanningTrip.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\PlanningTrip.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\PlanningTrip.cs",
@@ -310,7 +320,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "20260225112840_init.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225112840_init.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225112840_init.cs",
@@ -334,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Driver.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\Driver.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\Driver.cs",
@@ -346,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "DriverConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\DriverConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\DriverConfiguration.cs",
@@ -358,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "20260225111727_init8.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225111727_init8.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225111727_init8.cs",
@@ -370,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "20260225111603_init7.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225111603_init7.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225111603_init7.cs",
@@ -382,7 +392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "TripEstimatingConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\TripEstimatingConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\TripEstimatingConfiguration.cs",
@@ -394,7 +404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "TaxiReservationConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\TaxiReservationConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\TaxiReservationConfiguration.cs",
@@ -406,7 +416,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "TaxiConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\TaxiConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\TaxiConfiguration.cs",
@@ -418,7 +428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "TaxiCategoryConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Configurations\\TaxiCategoryConfiguration.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Configurations\\TaxiCategoryConfiguration.cs",
@@ -430,7 +440,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "20260225111301_init6.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225111301_init6.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225111301_init6.cs",
@@ -442,7 +452,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "20260225110758_init5.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225110758_init5.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225110758_init5.cs",
@@ -454,7 +464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "20260225104856_init3.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225104856_init3.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225104856_init3.cs",
@@ -466,7 +476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "20260225104038_init2.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Migrations\\20260225104038_init2.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Migrations\\20260225104038_init2.cs",
@@ -478,7 +488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "PersistenceAssembly.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\PersistenceAssembly.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\PersistenceAssembly.cs",
@@ -490,7 +500,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\Context\\AppDbContext.cs",
@@ -502,7 +512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "TripEstimating.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\TripEstimating.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\TripEstimating.cs",
@@ -514,7 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "TaxiReservation.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\TaxiReservation.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\TaxiReservation.cs",
@@ -526,7 +536,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Taxi.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\Taxi.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\Taxi.cs",
@@ -538,7 +548,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "TaxiCategory.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\TaxiCategory.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\TaxiCategory.cs",
@@ -550,7 +560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\BaseEntity.cs",
@@ -562,7 +572,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "DomainError.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Domain\\Entities\\DomainError.cs",
               "RelativeDocumentMoniker": "TaxiApp.Domain\\Entities\\DomainError.cs",
@@ -574,7 +584,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "ChatHub.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.Persistence\\SignalR\\ChatHub.cs",
               "RelativeDocumentMoniker": "TaxiApp.Persistence\\SignalR\\ChatHub.cs",
@@ -607,18 +617,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T08:34:33.429Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "TaxiReservationsController.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
-              "RelativeDocumentMoniker": "TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\TaxiApp\\TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
-              "RelativeToolTip": "TaxiApp.WebUI\\Controllers\\TaxiReservationsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T08:54:04.147Z"
             },
             {
               "$type": "Document",
